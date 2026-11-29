@@ -1,5 +1,10 @@
 # adivinha-palavra-front
 
+> **English summary**
+> Adivinha Palavra is a real-time multiplayer word-guessing game (a group Wordle) for 2–5 players. Each round one player picks the secret word and the others race to guess it in six tries.
+> Built with Svelte 5, Vite, socket.io-client, and Vitest. It talks to a shared Node.js/Socket.IO game server (private repo) and reuses the [arcade-hub-ui](https://github.com/Gabryelryba/arcade-hub-ui) package.
+> **Play it:** https://adivinha-palavra.onrender.com
+
 Adivinha Palavra é um site independente: um Wordle em grupo para 2 a 5 jogadores. A cada rodada um jogador escolhe a palavra secreta e os outros correm para adivinhar em seis tentativas. Todos escolhem uma vez; ganha quem somar mais pontos.
 
 Este repositório é só o site do jogo. O servidor é o [arcade-hub-back](https://github.com/Gabryelryba/arcade-hub-back) (id do jogo: `guess-word`), compartilhado com os outros jogos. O código comum (componentes, socket, i18n, estilos) vem do pacote [arcade-hub-ui](https://github.com/Gabryelryba/arcade-hub-ui).
